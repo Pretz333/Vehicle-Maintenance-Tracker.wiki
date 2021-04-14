@@ -14,4 +14,4 @@ The minimum criteria for success is to be able display the list of vehicles the 
 ## Potential Pitfalls
 We are currently considering using Android Rooms as an additional abstraction between the database and our code. As with adding in any external code, this can cause issues that are harder to debug and harder to fix. We do not need to learn any new APIs (that we currently know of). If we were to attempt to add in something like automatic vehicle value calculation or if we wanted to pull vehicle values from a used cars sales site (both of these are on the further enhancements list), then we would need to. We will need to learn how to make an APK of an app. Since we are not trying to put this on Google Play, we will not need to worry about proper signing, just making a functional APK. All members should be available for the entire duration of the project. Since the entire database is stored locally, we will not need to be concerned with abuse or fraud. If someone lies in their own notes, that is their own fault and responsibility.
 
-WP
+WP JH
