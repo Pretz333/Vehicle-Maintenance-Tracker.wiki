@@ -1,0 +1,17 @@
+## 1. What are three things your team did well?
+1. We made _considerable_ progress towards the minimum viable product. If we can keep up this pace for next week, we should have the MVP ready for next week, which allows us to have the remaining weeks as adding in the extra features we planned out during Iteration 0 and rigorously testing the application.
+2. The UI is nearly release ready. This is to say that we're not making temporary placeholders that don't look good, we've been making final-product UI since the beginning. This takes a large amount of time, but overall saves us work-hours by not needing to make a temporary solution for now and something like our current UI later.
+3. There were no chores to do. We spent 100% of our time either working on adding in features or squashing bugs. This is one of the major things that allowed us to have the high velocity that we did.
+
+## 2. What are three things you think your team could improve next iteration, and how should your team do so?
+1. Writing less buggy code: this week alone, we created or discovered 7 bugs. Since we are attempting to make everything release-ready after the first try, there are some odd interactions that we did not realize would happen. These interactions sometimes cause bugs and sometimes affect performance, so we then have to debug and fix them. Most of these were actually created last week, but we could not know that until we connected some of the systems together, such as the database and the UI. 
+2. Better communication. The three of us have worked together since the beginning of the semester between the Agile course and this course. This week's discussion had the least amount of communication out of every week we've ever worked together. If we had better communication, we probably could have fixed more bugs than we did. For example, several of the things that I (William) would be complicated to fix Alex explained how he could fix in one line. If I had mentioned it before our debrief, he probably would have had the time to fix it in this iteration.
+3. Start working on the project than our Tuesday 2PM meeting. When Alex has release duty (like this week), our release has to go out Thursday night at the latest due to his work schedule. If we only start working after the Tuesday "let's figure out what needs to get done" meeting, we only have around 50 hours until the Thursday debrief.
+
+## 3. What do you think the team should prioritize during the next iteration? Why?
+* Finishing what we were working on this week. As a quick example, William added in the ability to add vehicles and did most of the work for editing vehicles, but didn't have the time to test the feature and so didn't implement it for this iteration. 
+* Squashing more bugs. There's no point on working on more features if it's only going to generate more bugs. We should focus on fixing all of the bugs we've identified before making any more features.
+* After finishing what we were working on and fixing bugs, we should focus on the ability to create, read, update, and delete (CRUD) logs. Being able to have those four features on logs is the remaining step to our MVP. The UI is already created, so it should be able to be completed.
+
+## 4. Do you have any additional concerns or obstacles to success?
+* None that we are aware of at this time.
